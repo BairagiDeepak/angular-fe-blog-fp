@@ -1,0 +1,18 @@
+<div class="container">
+    <h1 class="text-center">Edit Post</h1>
+    <p class="text-center">From here you can Edit Blog Post.</p>
+<h2>Update your post</h2>
+<br>
+<form  class="form-control" (ngSubmit)="onSubmit()">
+    <label >Title :</label>
+    <input type="text" name="title" [(ngModel)]="title">
+    <br>
+    <br>
+    <label >Content :</label>
+    <textarea name="content" id="" [(ngModel)]="content"></textarea>
+    <br>
+    <br>
+    <button class="btn btn-dark">Update</button>
+</form>
+<br>
+</div>

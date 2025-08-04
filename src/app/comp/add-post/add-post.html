@@ -1,0 +1,17 @@
+<div class="container">
+    <h1 class="text-center">Create : Blog Post</h1>
+    <p class="text-center">Here you can create a new blog post.</p>
+<h1>You can create new post from here</h1>
+<br>
+<form  class="form-control" (ngSubmit)="onSubmit()">
+    <label >Title :</label>
+    <input type="text" name="title" [(ngModel)]="title">
+    <br>
+    <label >Content :</label>
+    <textarea name="content" id="" [(ngModel)]="content"></textarea>
+    <!-- <input textarea placeholder="Enter content" name="content" [(ngModel)]="content" required> -->
+    <br>
+    <button class="btn btn-dark">Create</button>
+</form>
+<br>
+</div>

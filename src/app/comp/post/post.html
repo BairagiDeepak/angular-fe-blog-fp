@@ -1,0 +1,21 @@
+<!-- <div *ngFor="let posts of postValue" [post]= "posts" class="card-group"> -->
+  <h2>Here is card section</h2>
+  <div class="row" class="card">
+    <div class="col-12 col-md-3 card mb-4">
+      
+    <img src={{post.imageUrl}} alt="Card image" height="10%" width="90%">
+    <div class="card-body">
+      <h5 class="card-title">{{post.title}}</h5>
+      <p class="card-text">{{post.content}}</p>
+      <p class="card-text">
+        <small class="text-muted">{{post.lastUpdated}}</small></p>
+
+    </div>
+    <a href="#" [routerLink]="['/blogs/edit-post', post.id]"  class="btn btn-primary" >Edit</a>
+    <br>
+    <button class="btn btn-danger" (click)="onDelete()">Delete</button>
+    </div>
+    
+  </div>
+ 
+<!------End Card section------>
