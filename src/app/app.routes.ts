@@ -21,7 +21,7 @@ export const routes: Routes = [
         loadComponent: () => import('./comp/add-post/add-post').then(m => m.AddPost)
     },
     {
-        path : "blogs/edit-post/:id",
+        path : "blogs/edit-post:id",
         loadComponent: () => import('./comp/edit-post/edit-post').then(m => m.EditPost)
     }
 ];
