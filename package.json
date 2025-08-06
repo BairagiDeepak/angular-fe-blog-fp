@@ -7,7 +7,10 @@
     "build": "ng build",
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
-    "serve:ssr:my-first-project": "node dist/my-first-project/server/server.mjs"
+    "serve:ssr:my-first-project": "node dist/my-first-project/server/server.mjs",
+    "generate:routes": "node generate-prerender-routes.js",
+  "prerender": "ng prerender",
+  "preprerender": "npm run generate:routes"
   },
   "prettier": {
     "overrides": [
